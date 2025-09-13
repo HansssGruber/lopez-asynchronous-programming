@@ -4,14 +4,14 @@ This project demonstrates the use of **ES6 Classes**, **Asynchronous JavaScript*
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ---
 
-## 🚀 Features
+##  Features
 
 
-### ✅ ES6 Classes
+###  ES6 Classes
 - **Student class**  
   - Properties: `id`, `name`, `age`, `course`  
   - Method: `introduce()` → returns a self-introduction.  
@@ -20,14 +20,14 @@ This project demonstrates the use of **ES6 Classes**, **Asynchronous JavaScript*
   - Method: `teach()` → returns a teaching statement.  
 
 
-### ✅ Asynchronous JavaScript
+###  Asynchronous JavaScript
 - Fetches JSON data from `data/students.json`.  
 - Implemented in **two styles**:
   - **Promises (`.then`)** → logs `"Promise Version"` with the data.  
   - **Async/Await** → logs `"Async/Await Version"` with the data.  
 
 
-### ✅ Fetch API & Display Data
+###  Fetch API & Display Data
 - Data is displayed dynamically in the browser:
   - **Students list** (with `*` highlight if age > 21).  
   - **Courses list** with their descriptions.  
